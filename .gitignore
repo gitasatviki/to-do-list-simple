@@ -3,5 +3,5 @@ obj/
 Gambar/
 *.depend
 *.exe
-*.o``
+*.o
 data.txt
